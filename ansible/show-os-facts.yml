@@ -1,0 +1,14 @@
+
+- name: Show OS distribution facts
+  hosts: all
+  gather_facts: yes
+  tasks:
+    - name: Print key Ansible facts
+      debug:
+        msg:
+          - "Distribution: {{ ansible_distribution }}"
+          - "Version: {{ ansible_distribution_version }}"
+          - "Major Version: {{ ansible_distribution_major_version }}"
+          - "OS Family: {{ ansible_os_family }}"
+          - "Package Manager: {{ ansible_pkg_mgr }}"
+
